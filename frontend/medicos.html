@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Médicos HCE</title>
+
+        <link rel="stylesheet" href="css/estilos.css">
+
+    </head>
+
+    <body>
+
+        <h2>Gestión Médicos</h2>
+
+        <input id="usuario_id" placeholder="Usuario ID">
+
+        <input id="fecha_nacimiento" type="date">
+
+        <input id="direccion" placeholder="Dirección">
+
+        <input id="telefono" placeholder="Teléfono">
+
+        <br><br>
+
+        <button onclick="guardarMedico()">
+
+            Guardar
+
+        </button>
+
+        <button onclick="consultarMedicos()">
+
+            Consultar
+
+        </button>
+
+        <button onclick="actualizarMedico()">
+
+            Actualizar
+
+        </button>
+
+        <br><br>
+
+        <table border="1">
+
+            <thead>
+
+            <tr>
+
+                <th>ID Usuario</th>
+                <th>Fecha Nacimiento</th>
+                <th>Dirección</th>
+                <th>Teléfono</th>
+
+            </tr>
+
+            </thead>
+
+            <tbody id="tablaMedicos">
+
+            </tbody>
+
+        </table>
+
+            <script src="js/medicos.js">
+
+            </script>
+
+    </body>
+
+</html>

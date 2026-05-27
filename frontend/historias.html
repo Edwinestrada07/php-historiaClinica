@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Historia Clínica</title>
+
+</head>
+
+<body>
+
+<h2>Historia Clínica</h2>
+
+<input id="paciente_historia"
+
+placeholder="Paciente">
+
+<input id="fecha_creacion"
+
+type="date">
+
+<input id="resumen"
+
+placeholder="Resumen">
+
+<br><br>
+
+<button onclick="guardarHistoria()">
+
+Guardar
+
+</button>
+
+<button onclick="consultarHistorias()">
+
+Consultar
+
+</button>
+
+<button onclick="actualizarHistoria()">
+
+Actualizar
+
+</button>
+
+<br><br>
+
+<table border="1">
+
+<thead>
+
+<tr>
+
+<th>Paciente</th>
+<th>Fecha</th>
+<th>Resumen</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tablaHistorias">
+
+</tbody>
+
+</table>
+
+<script src="js/historias.js"></script>
+
+</body>
+
+</html>
